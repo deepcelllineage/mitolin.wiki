@@ -1,10 +1,11 @@
 # Welcome to the mitolin wiki!
 
-mitolin is the first step of deepcelllineage's project
+mitolin is the first of deepcelllineage's projects
 
-## mitolin will include
+# Overview Wiki 
 
-1. Instructions on how to obtain data
-2. Descriptions of the data
-3. Instructions on how to process data from raw fastq files to phylogenetic trees 
-4. Scripts that have been used to process the data
+For information related to all of DeepCellLineage's (DCL's) projects, including mitolin, please go to the home page of the [DCL Overview Wiki](https://github.com/deepcelllineage/overview/wiki) 
+
+
+
+
